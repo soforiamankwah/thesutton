@@ -1,0 +1,1 @@
+Tiller Test (Regular 400 = copy, Medium 500 = headlines), as .woff and .otf. Demo/trial licence: buy the full licence for live commercial use; the full fonts also add missing symbols ($ & : | etc.).\n
